@@ -1,0 +1,1 @@
+See https://www.reddit.com/r/RocketLeagueBots/wiki/botguidepart1
