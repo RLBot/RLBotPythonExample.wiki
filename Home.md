@@ -1,1 +1,19 @@
-Welcome to the RLBotPythonExample wiki!
+# About
+
+The RLBot framework helps people create bots for use in Rocket League's offline modes, just for fun. It provides values from the game like car and ball position, and carries back button presses. RLBot works for up to 10 bots.
+
+- [Main website](http://www.rlbot.org/)
+- [Framework development on github](https://github.com/RLBot/RLBot)
+
+# Community
+- [Discord server](https://discord.gg/q9pbsWz)
+- [Subreddit](https://www.reddit.com/r/RocketLeagueBots/)
+
+# Tutorials
+- [Bot Programming Tutorial Series](https://www.reddit.com/r/RocketLeagueBots/wiki/botguidepart1)
+- [Quick Chat Tutorial](https://www.reddit.com/r/RocketLeagueBots/wiki/quickchat)
+- [Rendering Tutorial](https://www.reddit.com/r/RocketLeagueBots/wiki/rendering)
+
+
+
+
