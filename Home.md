@@ -10,7 +10,8 @@ The RLBot framework helps people create bots for use in Rocket League's offline 
 - [Subreddit](https://www.reddit.com/r/RocketLeagueBots/)
 
 # Tutorials
-- [Bot Programming Tutorial Series](https://www.reddit.com/r/RocketLeagueBots/comments/6vu1tr/how_to_create_a_rocket_league_bot_part_1/)
+- [Video tutorials by ddthj](https://youtu.be/NjJzPoo16iQ)
+- [Text tutorials by Blocks_](https://www.reddit.com/r/RocketLeagueBots/comments/6vu1tr/how_to_create_a_rocket_league_bot_part_1/)
 - [Quick Chat Tutorial](https://www.reddit.com/r/RocketLeagueBots/wiki/quickchat)
 - [Rendering Tutorial](https://www.reddit.com/r/RocketLeagueBots/wiki/rendering)
 
