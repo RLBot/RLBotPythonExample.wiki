@@ -77,7 +77,22 @@ def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
         'is_round_active': True,
         'is_kickoff_pause': False,
         'is_match_ended': False
-    }
+    },
+    'dropshot_tiles': [
+        {
+            'tile_state': 0 // UNKNOWN 
+        },
+        {
+            'tile_state': 1 // FILLED 
+        },
+        {
+            'tile_state': 2 // DAMAGED
+        },
+        {
+            'tile_state': 3 // OPEN
+        }
+    ],
+    'num_tiles': 140,
 }
 ```
 
