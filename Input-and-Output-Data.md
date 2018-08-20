@@ -120,29 +120,14 @@ The ControllerState has the following attributes:
 
 ```
 table ControllerState {
-  // -1 for full reverse, 1 for full forward
-  throttle:float;
-
-  // -1 for full left, 1 for full right
-  steer:float;
-
-  // -1 for nose down, 1 for nose up
-  pitch:float;
-
-  // -1 for full left, 1 for full right
-  yaw:float;
-
-  // -1 for roll left, 1 for roll right
-  roll:float;
-
-  // true if you want to press the jump button
-  jump:bool;
-
-  // true if you want to press the boost button
-  boost:bool;
-
-  // true if you want to press the handbrake button
-  handbrake:bool;
+  throttle:float; /// -1 for full reverse, 1 for full forward
+  steer:float; /// -1 for full left, 1 for full right
+  pitch:float; /// -1 for nose down, 1 for nose up
+  yaw:float; /// -1 for full left, 1 for full right
+  roll:float; /// -1 for roll left, 1 for roll right
+  jump:bool; /// true if you want to press the jump button
+  boost:bool; /// true if you want to press the boost button
+  handbrake:bool; /// true if you want to press the handbrake button
 }
 ```
 
@@ -168,6 +153,8 @@ table BoostPad {
   is_full_boost:bool;
 }
 ```
+
+Note: Dropshot tiles can be found in FieldInfo as GoalInfo objects.
 
 In python you can retrieve this information by calling `get_field_info()` on the BaseAgent:
 
