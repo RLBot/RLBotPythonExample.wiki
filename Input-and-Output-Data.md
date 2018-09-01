@@ -16,7 +16,7 @@ def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
 ### Sample game tick packet
 
 ```python
-{
+packet: {
     'game_cars': [
         {
             'physics': {
@@ -134,27 +134,30 @@ table ControllerState {
 ## Field Info
 A few values are constant, like the locations of boosts and goals. Some of these can be found in the FieldInfo data. FieldInfo contains the following:
 
-```
-table FieldInfo {
-  // Boost pads will be sorted according to (y * 100 + x), and
-  // BoostPadStates (those in the game tick packet) will be provided in the same order.
-  boost_pads:[BoostPad];
-  goals:[GoalInfo];
-}
-
-table GoalInfo {
-  team_num:int;
-  location:Vector3;
-  direction:Vector3;
-}
-
-table BoostPad {
-  location:Vector3;
-  is_full_boost:bool;
+```python
+field_info: {
+    'boost_pads': [
+        {
+            'location': Vector3,
+            'is_full_boost': boolean
+        },
+        { ... }
+    ],
+    'num_boosts': int,
+    'goals': [
+        {
+            'team_num': int,
+            'location': Vector3,
+            'direction': Vector3
+        },
+        { ... }
+    ],
+    'num_goals': int
 }
 ```
 
 Note: Dropshot tiles can be found in FieldInfo as GoalInfo objects.
+Note2: Boost pads and Dropshot tiles will be sorted according to `y * 100 + x`, just like their counterparts (`game_boosts` and `dropshot_tiles` that contain their current state) in the game tick packet.
 
 In python you can retrieve this information by calling `get_field_info()` on the BaseAgent:
 
