@@ -8,12 +8,16 @@ For a general description of the feature and its possibilities, please see https
 
 The basic call takes this form: 
 ```Python
+from rlbot.utils.game_state_util import GameState
+
 game_state = GameState()
 self.set_game_state(game_state)
 ```
 
 You can do that from anywhere in your bot code. That example doesn't do anything because nothing was specified on the GameState object. You can specify parts of your desired game state like this:
 ```Python
+from rlbot.utils.game_state_util import GameState, BallState, CarState, Physics, Vector3, Rotator
+
 car_state = CarState(jumped=False, double_jumped=False, boost_amount=87, 
                      physics=Physics(velocity=Vector3(z=500), rotation=Rotator(math.pi / 2, 0, 0), angular_velocity=Vector3(0, 0, 0)))
 
