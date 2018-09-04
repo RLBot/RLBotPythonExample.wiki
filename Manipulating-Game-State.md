@@ -30,4 +30,4 @@ With the above code, the bot will fling itself upward with its front pointed to 
 
 ### Taking a snapshot
 
-Try using `GameState.create_from_gametickpacket()` to capture the current state of the ball and cars for later use! You could implement a "quicksave / quickload" type functionality with this.
+Try something like `self.saved_state = GameState.create_from_gametickpacket(game_tick_packet)` to capture the current state of the ball and cars for later use! You could implement a "quicksave / quickload" type functionality with this.
