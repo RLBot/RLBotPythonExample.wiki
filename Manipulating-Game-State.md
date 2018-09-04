@@ -1,5 +1,3 @@
-# Feature is not released yet, this document is a preview!
-
 ## Overview
 
 For a general description of the feature and its possibilities, please see https://github.com/RLBot/RLBot/wiki/Manipulating-Game-State
@@ -29,3 +27,7 @@ self.set_game_state(game_state)
 ```
 
 With the above code, the bot will fling itself upward with its front pointed to the ceiling, and warp the ball to the middle of the field but without altering its z position.
+
+### Taking a snapshot
+
+Try using `GameState.create_from_gametickpacket()` to capture the current state of the ball and cars for later use! You could implement a "quicksave / quickload" type functionality with this.
