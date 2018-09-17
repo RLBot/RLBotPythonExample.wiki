@@ -11,14 +11,10 @@ Main website: http://www.rlbot.org/
 # Documentation
 
 - [Input and output data](https://github.com/RLBot/RLBotPythonExample/wiki/Input-and-Output-Data)
+- [Rendering drawings on screen](https://github.com/RLBot/RLBotPythonExample/wiki/Rendering)
 - [Main wiki (not python specific)](https://github.com/RLBot/RLBot/wiki)
 
 # Tutorials
 - [Video tutorials by ddthj](https://youtu.be/NjJzPoo16iQ)
 - [Text tutorials by Blocks_](https://www.reddit.com/r/RocketLeagueBots/comments/6vu1tr/how_to_create_a_rocket_league_bot_part_1/)
 - [Quick Chat Tutorial](https://www.reddit.com/r/RocketLeagueBots/wiki/quickchat)
-- [Rendering Tutorial](https://www.reddit.com/r/RocketLeagueBots/wiki/rendering)
-
-
-
-
