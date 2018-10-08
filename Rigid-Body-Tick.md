@@ -1,6 +1,8 @@
-The RigidBodyTick is a lower-level representation of physics data which updates at 120Hz and is not subject to interpolation. You can still make a great bot without it, but this feature is quite nice for the scientists among us.
+The `RigidBodyTick` contains the raw data used by Rocket League's physics engine. It updates at Rocket's League constant physics tick rate (120Hz). In contrast to the `GameTickPacket`, data in the `RigidBodyTick` is not interpolated to match the graphics refresh rate.
 
-You can retrieve it with `self.get_rigid_body_tick()`.
+This is an advanced feature! You can still make a great bot without it, but having this data is quite nice for the physicists among us.
+
+You can retrieve it with `BaseAgent.get_rigid_body_tick()`.
 
 ## Sample RigidBodyTick
 
@@ -9,6 +11,9 @@ rigid_body_tick = {
     'players': [
         {
             'state': {
+                # `frame` is the number of physics ticks that have occurred for
+                # a rigid body. It advances by one for each 120Hz tick, so you
+                # can convert it to seconds (if desired) by dividing by 120.
                 'frame': 34891,
                 'location': {'x': 0.0, 'y': 0.0, 'z': 0.0},
                 'rotation': {'x': 1.0, 'y': 0.0, 'z': 0.0, 'w': 0.0},  # This is a quaternion!
