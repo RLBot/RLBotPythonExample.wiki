@@ -68,10 +68,10 @@ packet: {
             'hit_location': {'x': 0.0, 'y': 0.0, 'z': 0.0},
             'hit_normal': {'x': 0.0, 'y': 0.0, 'z': 0.0}
         },
-        'dropshot_info': {
-            'damageIndex': 0,
-            'absorbedForce': 0,
-            'forceAccumRecent': 0
+        'drop_shot_info': {
+            'damage_index': 0,
+            'absorbed_force': 0,
+            'force_accum_recent': 0
         }
     },
     'game_info': {
