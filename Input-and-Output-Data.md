@@ -67,6 +67,11 @@ packet: {
             'time_seconds': 120.63,
             'hit_location': {'x': 0.0, 'y': 0.0, 'z': 0.0},
             'hit_normal': {'x': 0.0, 'y': 0.0, 'z': 0.0}
+        },
+        'dropshot_info': {
+            'damageIndex': 0,
+            'absorbedForce': 0,
+            'forceAccumRecent': 0
         }
     },
     'game_info': {
