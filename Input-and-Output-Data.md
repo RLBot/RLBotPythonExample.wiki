@@ -180,11 +180,9 @@ class ExampleBot(BaseAgent):
         
         # Manually construct a list of all big boost pads
         # info.boost_pads has a fixed size but info.num_boosts is how many pads there actually are
-        count = info.num_boosts
         big_pads = []
-        for i, pad in enumerate(info.boost_pads):
-            if i => count:
-                break
+        for i in range(info.num_boosts):
+            pad = info.boost_pads[i]
             if pad.is_full_boost:
                 big_pads.append(pad)
 ```
