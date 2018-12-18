@@ -35,7 +35,7 @@ Now that we've covered how to send quick chats, let's take a look at an example 
         score = [0, 0]  # Index 0 is team0, index 1 is team1
 
         for car in packet.game_cars:
-            score[car.Team] += car.score_info.goals
+            score[car.team] += car.score_info.goals
 
         return score
 
@@ -57,4 +57,4 @@ Now that we've covered how to send quick chats, let's take a look at an example 
 
 We've implemented the `get_game_score` function since RLBot doesn't provide a value that shows the team's overall goals, but just individual goals. We use `self.previous_frame_opponent_score` so that we can see if the other team's score has increased. We send the quick chat message if the opponent's score has increased since last frame.
 
-Note: `initialize_agent` is called after the bot is ready to start. This is when we want to declare variables like `self.previous_frame_opponent_score`. It is recommended to use `initialize_agent` instead of overriding `__init__` and calling `super`.
+Note: `initialize_agent` is called after the bot is ready to start. This is when we want to declare variables like `self.previous_frame_opponent_score`. It is recommended to use `initialize_agent` instead of overriding `__init__` and calling `super`, because the bot may not be fully ready (e.g. `self.get_field_info` will not work) when the bot object is being created.
