@@ -81,7 +81,8 @@ packet: {
         'is_unlimited_time': False,
         'is_round_active': True,
         'is_kickoff_pause': False,
-        'is_match_ended': False
+        'is_match_ended': False,
+        'world_gravity_z': -650.0
     },
     'dropshot_tiles': [
         {
