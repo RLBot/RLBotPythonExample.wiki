@@ -82,7 +82,8 @@ packet: {
         'is_round_active': True,
         'is_kickoff_pause': False,
         'is_match_ended': False,
-        'world_gravity_z': -650.0
+        'world_gravity_z': -650.0,
+        'game_speed': 1.0
     },
     'dropshot_tiles': [
         {
