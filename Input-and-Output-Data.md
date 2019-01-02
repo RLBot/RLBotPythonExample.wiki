@@ -1,5 +1,5 @@
 ## GameTickPacket
-Every tick your bot will receive a GameTickPacket from the framework. The packet will contain all the raw values from the game (such as car and ball locations). Your bot receives the packet in the `get_output(self, packet)` function and you should return a ControllerState which describes what your bot's response is.
+Every tick, your bot will receive a GameTickPacket from the framework. The packet will contain all the raw values from the game (such as car and ball locations). Your bot receives the packet in the `get_output(self, packet)` function and you should return a ControllerState which describes what your bot's response is.
 
 Getting values from the packet is simple:
 
@@ -166,7 +166,7 @@ field_info: {
 Note: Dropshot tiles can be found in FieldInfo as GoalInfo objects.
 Note2: Boost pads and Dropshot tiles will be sorted according to `y * 100 + x`, just like their counterparts (`game_boosts` and `dropshot_tiles` that contain their current state) in the game tick packet.
 
-In python you can retrieve this information by calling `get_field_info()` on the BaseAgent:
+In Python, you can retrieve this information by calling `get_field_info()` on the BaseAgent:
 
 ```python
 from rlbot.agents.base_agent import BaseAgent, SimpleControllerState
