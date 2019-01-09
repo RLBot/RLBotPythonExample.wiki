@@ -66,7 +66,8 @@ packet: {
             'player_name': 'Beavis',
             'time_seconds': 120.63,
             'hit_location': {'x': 0.0, 'y': 0.0, 'z': 0.0},
-            'hit_normal': {'x': 0.0, 'y': 0.0, 'z': 0.0}
+            'hit_normal': {'x': 0.0, 'y': 0.0, 'z': 0.0},
+            'team': 0
         },
         'drop_shot_info': {
             'damage_index': 0,
