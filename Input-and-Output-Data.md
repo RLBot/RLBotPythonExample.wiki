@@ -100,6 +100,16 @@ packet: {
         }
     ],
     'num_tiles': 140,
+    'teams': [
+        {
+            'team_index': 0,
+            'score': 7
+        },
+        { ... }
+    ],
+    'num_teams': 2,
+
+
 }
 ```
 
