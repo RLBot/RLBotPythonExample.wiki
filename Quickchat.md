@@ -17,7 +17,7 @@ Let's take a look at how to implement quick chats.
 
 This is just a simple example that spams "Wow!" until chat gets temporarily disabled for the bot.
 
-We must import `QuickChats` from the rlbot module in order to use quick chats (line 2). The method `send_quick_chat` (line 7) exists in the `BaseAgent` class, so our `QuickChatExampleAgent` automatically inherits this class method when deriving from `BaseAgent`.
+We must import `QuickChats` from the rlbot module in order to use quick chats (line 2). The method `send_quick_chat` (line 8) exists in the `BaseAgent` class, so our `QuickChatExampleAgent` automatically inherits this class method when deriving from `BaseAgent`.
 
 The first parameter of `send_quick_chat` is the visibility of our chat message we're going to send. This is a `bool` (`True` for team-only or `False` for everyone), but it is recommended to use `QuickChat.CHAT_TEAM_ONLY`, `QuickChat.CHAT_EVERYONE`, or `QuickChat.CHAT_NONE` instead for clarity's sake.
 
