@@ -14,7 +14,7 @@ ball_prediction_struct = {
             'velocity': {'x': 0.0, 'y': 0.0, 'z': 0.0},
             'angular_velocity': {'x': 0.0, 'y': 0.0, 'z': 0.0}
         },
-        'game_seconds': 0.0
+        'game_seconds': 0.0,
     },
     { ... }
     'num_slices': 360,
