@@ -4,16 +4,18 @@
 
 Let's take a look at how to implement quick chats.
 
-    from rlbot.agents.base_agent import BaseAgent
-    from rlbot.utils.structures.quick_chats import QuickChats
+```python
+from rlbot.agents.base_agent import BaseAgent
+from rlbot.utils.structures.quick_chats import QuickChats
 
 
-    class QuickChatExampleAgent(BaseAgent):
-        def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
-            controller = SimpleControllerState()
-            self.send_quick_chat(QuickChats.CHAT_EVERYONE, QuickChats.Reactions_Wow)
+class QuickChatExampleAgent(BaseAgent):
+    def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
+        controller = SimpleControllerState()
+        self.send_quick_chat(QuickChats.CHAT_EVERYONE, QuickChats.Reactions_Wow)
 
-            return controller
+        return controller
+```
 
 This is just a simple example that spams "Wow!" until chat gets temporarily disabled for the bot.
 
@@ -27,33 +29,35 @@ The second parameter of `send_quick_chat` is the actual message of the chat mess
 
 Now that we've covered how to send quick chats, let's take a look at an example that sends "Nice shot!" whenever the other team scores against the bot.
 
-    from rlbot.agents.base_agent import BaseAgent
-    from rlbot.utils.structures.quick_chats import QuickChats
+```python
+from rlbot.agents.base_agent import BaseAgent
+from rlbot.utils.structures.quick_chats import QuickChats
 
 
-    def get_game_score(packet: GameTickPacket):
-        score = [0, 0]  # Index 0 is team0, index 1 is team1
+def get_game_score(packet: GameTickPacket):
+    score = [0, 0]  # Index 0 is team0, index 1 is team1
 
-        for car in packet.game_cars:
-            score[car.team] += car.score_info.goals
+    for car in packet.game_cars:
+        score[car.team] += car.score_info.goals
 
-        return score
+    return score
 
 
-    class QuickChatExampleAgent(BaseAgent):
-        def initialize_agent():
-            self.previous_frame_opponent_score = 0
+class QuickChatExampleAgent(BaseAgent):
+    def initialize_agent():
+        self.previous_frame_opponent_score = 0
 
-        def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
-            controller = SimpleControllerState()
+    def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
+        controller = SimpleControllerState()
 
-            current_score = get_game_score(packet)
-            if self.previous_frame_opponent_score < current_score[not self.team]:
-                self.send_quick_chat(QuickChats.CHAT_EVERYONE, QuickChats.Compliments_NiceShot)
+        current_score = get_game_score(packet)
+        if self.previous_frame_opponent_score < current_score[not self.team]:
+            self.send_quick_chat(QuickChats.CHAT_EVERYONE, QuickChats.Compliments_NiceShot)
 
-            self.previous_frame_opponent_score = current_score[not self.team]
+        self.previous_frame_opponent_score = current_score[not self.team]
 
-            return controller
+        return controller
+```
 
 We've implemented the `get_game_score` function since RLBot doesn't provide a value that shows the team's overall goals, but just individual goals. We use `self.previous_frame_opponent_score` so that we can see if the other team's score has increased. We send the quick chat message if the opponent's score has increased since last frame.
 
