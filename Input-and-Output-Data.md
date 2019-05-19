@@ -77,7 +77,7 @@ packet: {
     },
     'game_info': {
         'seconds_elapsed': 405.12,
-        'game_time_remaining': 34.88,
+        'game_time_remaining': 34.0,
         'is_overtime': False,
         'is_unlimited_time': False,
         'is_round_active': True,
