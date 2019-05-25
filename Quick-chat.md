@@ -1,3 +1,5 @@
+# NOTE: Quick chat currently does not work due to limitations in the Psyonix bot API used by RLBot. Please see [Matchcomms](https://github.com/RLBot/RLBot/wiki/Matchcomms) for communication between bots.
+
 [An example of a bot using quick chat](https://gfycat.com/AgreeableCalculatingBackswimmer)
 
 ## Basics
