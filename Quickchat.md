@@ -1,4 +1,4 @@
-### NOTE: Quick chat currently does not show up in the game chat due to limitations in the Psyonix bot API used by RLBot.
+### NOTE: Quick chat currently does not show up in the game chat due to limitations in the Psyonix bot API used by RLBot. However, Python bots can still send and receive quick chat messages.
 
 [An example of a bot using quick chat](https://gfycat.com/AgreeableCalculatingBackswimmer)
 
