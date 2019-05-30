@@ -59,7 +59,7 @@ class QuickChatExampleAgent(BaseAgent):
         return controller
 
     def handle_quick_chat(self, index, team, quick_chat):
-        if team ~= self.team and quick_chat == QuickChats.Compliments_NiceShot:
+        if team != self.team and quick_chat == QuickChats.Compliments_NiceShot:
             self.send_quick_chat(QuickChats.CHAT_EVERYONE, QuickChats.Compliments_Thanks)
 ```
 
