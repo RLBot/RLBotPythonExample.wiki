@@ -1,3 +1,26 @@
+## BaseAgent
+The base agent has some useful values that we can read from in order to get some basic information about the car that we are controlling, the team our car is on, and even the name of our car in the game.
+
+These values can be accessed at any time from the base agent using the `self` parameter:
+
+```python
+def initialize_agent(self):
+    # Print the bot's team
+    print(self.team)
+
+def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
+    # Get our car
+    my_car = packet.game_cars[self.index]
+```
+
+Some useful values to know are:
+
+```python
+self.team = 0                # The team that our bot is on
+self.name = "ExampleBot"     # Our bot's in-game name
+self.index = 2               # The index of the car our agent is controlling
+```
+
 ## GameTickPacket
 Every tick, your bot will receive a GameTickPacket from the framework. The packet will contain all the raw values from the game (such as car and ball locations). Your bot receives the packet in the `get_output(self, packet)` function and you should return a ControllerState which describes what your bot's response is.
 
