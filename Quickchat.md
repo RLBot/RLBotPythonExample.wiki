@@ -57,8 +57,14 @@ class QuickChatExampleAgent(BaseAgent):
         self.previous_frame_opponent_score = current_score[not self.team]
 
         return controller
+
+    def handle_quick_chat(self, index, team, quick_chat):
+        if team ~= self.team and quick_chat == QuickChats.Compliments_NiceShot:
+            self.send_quick_chat(QuickChats.CHAT_EVERYONE, QuickChats.Compliments_Thanks)
 ```
 
 We've implemented the `get_game_score` function since RLBot doesn't provide a value that shows the team's overall goals, but just individual goals. We use `self.previous_frame_opponent_score` so that we can see if the other team's score has increased. We send the quick chat message if the opponent's score has increased since last frame.
+
+Additionally, by using the `handle_quick_chat` function in `BaseAgent`, we can respond to other bot's quick chats as well. So whenever another bot says nice shot, we can say thanks.
 
 Note: `initialize_agent` is called after the bot is ready to start. This is when we want to declare variables like `self.previous_frame_opponent_score`. It is recommended to use `initialize_agent` instead of overriding `__init__` and calling `super`, because the bot may not be fully ready (e.g. `self.get_field_info` will not work) when the bot object is being created.
