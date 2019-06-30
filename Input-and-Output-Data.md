@@ -158,7 +158,7 @@ class ExampleBot(BaseAgent):
 The ControllerState has the following attributes:
 
 ```
-table ControllerState {
+{
   throttle:float; /// -1 for full reverse, 1 for full forward
   steer:float; /// -1 for full left, 1 for full right
   pitch:float; /// -1 for nose down, 1 for nose up
@@ -167,6 +167,7 @@ table ControllerState {
   jump:bool; /// true if you want to press the jump button
   boost:bool; /// true if you want to press the boost button
   handbrake:bool; /// true if you want to press the handbrake button
+  use_item:bool; /// true if you want to use a rumble item
 }
 ```
 
