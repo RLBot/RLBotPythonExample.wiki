@@ -48,15 +48,6 @@ packet: {
                 'velocity': {'x': 0.0, 'y': 0.0, 'z': 0.0},
                 'angular_velocity': {'x': 0.0, 'y': 0.0, 'z': 0.0}
             },
-            'score_info': {
-                'score': 350,
-                'goals': 1,
-                'own_goals': 0,
-                'assists': 1,
-                'saves': 0,
-                'shots': 2,
-                'demolitions': 0,
-            },
             'is_demolished': False,
             'has_wheel_contact': True,
             'is_super_sonic': False,
@@ -90,7 +81,8 @@ packet: {
             'time_seconds': 120.63,
             'hit_location': {'x': 0.0, 'y': 0.0, 'z': 0.0},
             'hit_normal': {'x': 0.0, 'y': 0.0, 'z': 0.0},
-            'team': 0
+            'team': 0,
+            'player_index': 0
         },
         'drop_shot_info': {
             'damage_index': 0,
@@ -109,21 +101,6 @@ packet: {
         'world_gravity_z': -650.0,
         'game_speed': 1.0
     },
-    'dropshot_tiles': [
-        {
-            'tile_state': 0 // UNKNOWN 
-        },
-        {
-            'tile_state': 1 // FILLED 
-        },
-        {
-            'tile_state': 2 // DAMAGED
-        },
-        {
-            'tile_state': 3 // OPEN
-        }
-    ],
-    'num_tiles': 140,
     'teams': [
         {
             'team_index': 0,
