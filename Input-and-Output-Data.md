@@ -56,7 +56,8 @@ packet: {
             'double_jumped': True,
             'name': 'Jupiter',
             'team': 0,
-            'boost': 48.0
+            'boost': 48.0,
+            'hitbox': {'length': 118, 'width': 84, 'height': 36}
         },
         { ... }
     ],
@@ -88,6 +89,12 @@ packet: {
             'damage_index': 0,
             'absorbed_force': 0,
             'force_accum_recent': 0
+        }
+        'collision_shape': {
+            'type': 1,
+            'box': {'length': 153.0, 'width': 153.0, 'height': 153.0},
+            'sphere': {'diameter': 184.0},
+            'cylinder': {'diameter': 184.0, 'height': 30.0}
         }
     },
     'game_info': {
