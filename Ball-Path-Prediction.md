@@ -2,6 +2,7 @@
 
 This feature gives you the predicted ball path. For more details, see the main wiki at https://github.com/RLBot/RLBot/wiki/Ball-Path-Prediction
 
+To get the ball prediction struct simply call the `get_ball_prediction_struct()` function on the BaseAgent which all bots inherit from.
 
 ## Sample BallPrediction
 
