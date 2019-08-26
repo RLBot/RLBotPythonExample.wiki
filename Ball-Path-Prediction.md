@@ -24,6 +24,8 @@ ball_prediction_struct = {
 
 ## Example
 
+Assume the following is written in a bots `get_output()` function. It prints all the predicted locations of the ball.
+
 ```Python
 ball_prediction = self.get_ball_prediction_struct()
 
