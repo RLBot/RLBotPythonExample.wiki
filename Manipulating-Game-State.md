@@ -32,7 +32,7 @@ self.set_game_state(game_state)
 With the above code:
 * The bot will fling itself upward with its front pointed to the ceiling.
 * The ball will warp to the middle of the field but without altering its z position.
-* The world gravity will act weakly upwards.
+* The world gravity will act weakly upwards. **Warning:** Setting gravity every frame will likely cause your game to lag!
 * The game's speed will be reduced to 80% of the normal speed.
 
 ### Taking a snapshot
