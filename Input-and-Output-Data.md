@@ -57,7 +57,8 @@ packet: {
             'name': 'Jupiter',
             'team': 0,
             'boost': 48.0,
-            'hitbox': {'length': 118, 'width': 84, 'height': 36}
+            'hitbox': {'length': 118, 'width': 84, 'height': 36},
+            'hitbox_offset': {'x': 13.88, 'y': 0.0, 'z': 20.75}
         },
         { ... }
     ],
