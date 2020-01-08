@@ -32,7 +32,7 @@ self.set_game_state(game_state)
 With the above code:
 * The bot will fling itself upward with its front pointed to the ceiling.
 * The ball will warp to the middle of the field but without altering its z position.
-* The world gravity will act weakly upwards.
+* The world gravity will act weakly upwards. Note: Setting gravity to 0 will reset the gravity to normal settings. If you want to disable gravity, set the gravity to something very small like 0.0001.
 * The game's speed will be reduced to 80% of the normal speed.
 
 **Warning:** Setting gravity and game speed every frame will likely cause your game to lag! It is strongly recommended you only set them when required (e.g. only at the start of the game).
