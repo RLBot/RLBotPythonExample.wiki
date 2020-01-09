@@ -11,9 +11,9 @@ Main website: http://www.rlbot.org/
 # Documentation
 
 - [Input and output data](https://github.com/RLBot/RLBotPythonExample/wiki/Input-and-Output-Data)
-- [Rendering drawings on screen](https://github.com/RLBot/RLBotPythonExample/wiki/Rendering)
+- [Rendering drawings on screen](https://github.com/RLBot/RLBot/wiki/Rendering)
 - [Matchcomms (communication between bots)](https://github.com/RLBot/RLBot/wiki/Matchcomms)
-- [Main wiki (not python specific)](https://github.com/RLBot/RLBot/wiki)
+- [Main wiki (not Python specific)](https://github.com/RLBot/RLBot/wiki)
 
 # Tutorials
 - [Video tutorials by ddthj](https://youtu.be/NjJzPoo16iQ)
