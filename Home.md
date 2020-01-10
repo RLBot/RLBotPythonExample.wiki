@@ -17,5 +17,6 @@ Main website: http://www.rlbot.org/
 
 # Tutorials
 - [Video tutorials by ddthj](https://youtu.be/NjJzPoo16iQ)
+- [Video tutorials from Learn Code By Gaming](https://www.youtube.com/watch?v=DwBB7871rX0)
 - [Text tutorials by Blocks_](https://www.reddit.com/r/RocketLeagueBots/comments/6vu1tr/how_to_create_a_rocket_league_bot_part_1/)
 - [Quick chat tutorial](https://github.com/RLBot/RLBotPythonExample/wiki/Quickchat)
