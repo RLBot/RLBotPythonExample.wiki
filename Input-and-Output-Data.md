@@ -21,6 +21,41 @@ self.name = "ExampleBot"     # Our bot's in-game name
 self.index = 2               # The index of the car our agent is controlling
 ```
 
+## Mutators
+
+Mutators can only be set before the game starts by a human.
+
+To get the current mutators, do something like this:
+
+```python
+def initialize_agent(self):
+    mutators = self.get_match_settings().MutatorSettings()
+
+    # Examples
+    # Here we get the current gravity & boost acceleration
+    # View all options in rlbot.messages.MutatorSettings
+    # These values are from the Physics section of the Useful Game Values wiki -> https://github.com/RLBot/RLBot/wiki/Useful-Game-Values#physics
+
+    gravity = [
+        Vector3(0, 0, -650),
+        Vector3(0, 0, -325),
+        Vector3(0, 0, -1137.5),
+        Vector3(0, 0, -3250)
+    ]
+
+    base_boost_accel = 991 + (2/3)
+
+    boost_accel = [
+        base_boost_accel,
+        base_boost_accel * 1.5,
+        base_boost_accel * 2,
+        base_boost_accel * 10
+    ]
+
+    self.gravity = gravity[mutators.GravityOption()]
+    self.boost_accel = boost_accel[mutators.BoostStrengthOption()]
+```
+
 ## GameTickPacket
 Every tick, your bot will receive a GameTickPacket from the framework. The packet will contain all the raw values from the game (such as car and ball locations). Your bot receives the packet in the `get_output(self, packet)` function and you should return a ControllerState which describes what your bot's response is.
 
