@@ -33,7 +33,7 @@ def initialize_agent(self):
 
     # Examples
     # Here we get the current gravity & boost acceleration
-    # View all options in rlbot.messages.MutatorSettings
+    # View all options in rlbot.messages.flat.MutatorSettings
     # These values are from the Physics section of the Useful Game Values wiki -> https://github.com/RLBot/RLBot/wiki/Useful-Game-Values#physics
 
     gravity = [
