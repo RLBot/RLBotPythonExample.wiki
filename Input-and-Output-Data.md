@@ -36,21 +36,21 @@ def initialize_agent(self):
     # View all options in rlbot.messages.flat.MutatorSettings
     # These values are from the Physics section of the Useful Game Values wiki -> https://github.com/RLBot/RLBot/wiki/Useful-Game-Values#physics
 
-    gravity = [
-        Vector3(0, 0, -650),  # Default
-        Vector3(0, 0, -325),  # Low
-        Vector3(0, 0, -1137.5),  # High
-        Vector3(0, 0, -3250)  # Super high
-    ]
+    gravity = (
+        (0, 0, -650),  # Default
+        (0, 0, -325),  # Low
+        (0, 0, -1137.5),  # High
+        (0, 0, -3250)  # Super high
+    )
 
     base_boost_accel = 991 + (2/3)
 
-    boost_accel = [
+    boost_accel = (
         base_boost_accel, # Default
         base_boost_accel * 1.5, # Strength x 1.5
         base_boost_accel * 2,  # Strength x 2
         base_boost_accel * 10  # Strength x 10
-    ]
+    )
 
     self.gravity = gravity[mutators.GravityOption()]
     self.boost_accel = boost_accel[mutators.BoostStrengthOption()]
