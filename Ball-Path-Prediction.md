@@ -35,6 +35,5 @@ if ball_prediction is not None:
     for i in range(0, ball_prediction.num_slices):
         prediction_slice = ball_prediction.slices[i]
         location = prediction_slice.physics.location
-        self.logger.info("At time {}, the ball will be at ({}, {}, {})"
-                         .format(prediction_slice.game_seconds, location.x, location.y, location.z))
+        self.logger.info(f"At time {prediction_slice.game_seconds}, the ball will be at ({location.x}, {location.y}, {location.z})")
 ```
