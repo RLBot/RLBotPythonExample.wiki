@@ -68,3 +68,88 @@ We've implemented the `get_game_score` function since RLBot doesn't provide a va
 Additionally, by using the `handle_quick_chat` function in `BaseAgent`, we can respond to other bot's quick chats as well. So whenever another bot says nice shot, we can say thanks.
 
 Note: `initialize_agent` is called after the bot is ready to start. This is when we want to declare variables like `self.previous_frame_opponent_score`. It is recommended to use `initialize_agent` instead of overriding `__init__` and calling `super`, because the bot may not be fully ready (e.g. `self.get_field_info` will not work) when the bot object is being created.
+
+## Available Quickchat Commands
+
+The following quickchat commands are available to use. 
+
+### Information
+
+* Information_IGotIt
+* Information_NeedBoost
+* Information_TakeTheShot
+* Information_Defending
+* Information_GoForIt
+* Information_Centering
+* Information_AllYours
+* Information_InPosition
+* Information_Incoming
+
+### Compliments
+
+*  Compliments_NiceShot
+*  Compliments_GreatPass
+*  Compliments_Thanks
+*  Compliments_WhatASave 
+*  Compliments_NiceOne 
+*  Compliments_WhatAPlay
+*  Compliments_GreatClear
+*  Compliments_NiceBlock 
+
+### Reactions
+
+*  Reactions_OMG
+*  Reactions_Noooo
+*  Reactions_Wow
+*  Reactions_CloseOne
+*  Reactions_NoWay
+*  Reactions_HolyCow
+*  Reactions_Whew
+*  Reactions_Siiiick
+*  Reactions_Calculated
+*  Reactions_Savage
+*  Reactions_Okay
+
+### Apologies
+
+*  Apologies_Cursing
+*  Apologies_NoProblem
+*  Apologies_Whoops
+*  Apologies_Sorry
+*  Apologies_MyBad
+*  Apologies_Oops
+*  Apologies_MyFault
+
+### Post Game
+
+*  PostGame_Gg
+*  PostGame_WellPlayed
+*  PostGame_ThatWasFun
+*  PostGame_Rematch
+*  PostGame_OneMoreGame
+*  PostGame_WhatAGame
+*  PostGame_NiceMoves
+*  PostGame_EverybodyDance
+
+### Custom Quickchats
+
+The following are custom quickchats made by bot makers.
+*  Custom_Toxic_WasteCPU ("Waste of CPU cycles")
+*  Custom_Toxic_GitGut ("Git gud*")
+*  Custom_Toxic_DeAlloc ("De-Allocate Yourself")
+*  Custom_Toxic_404NoSkill ("404: Your skill not found")
+*  Custom_Toxic_CatchVirus ("Get a virus")
+*  Custom_Useful_Passing ("Passing!")
+*  Custom_Useful_Faking ("Faking!")
+*  Custom_Useful_Demoing ("Demoing!")
+*  Custom_Useful_Bumping ("BOOPING")
+*  Custom_Compliments_TinyChances ("The chances of that was 47525 to 1*")
+*  Custom_Compliments_SkillLevel ("Who upped your skill level?")
+*  Custom_Compliments_proud ("Your programmer should be proud")
+*  Custom_Compliments_GC ("You're the GC of Bots")
+*  Custom_Compliments_Pro ("Are you <Insert Pro>Bot? *")
+*  Custom_Excuses_Lag ("Lag")
+*  Custom_Excuses_GhostInputs ("Ghost inputs")
+*  Custom_Excuses_Rigged ("RIGGED")
+*  Custom_Toxic_MafiaPlays ("Mafia plays!")
+*  Custom_Exclamation_Yeet ("Yeet!")
