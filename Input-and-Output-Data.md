@@ -131,7 +131,7 @@ def initialize_agent(self):
     mutators = self.get_match_settings().MutatorSettings()
 
     # Examples
-    # Here we get the current gravity & boost acceleration
+    # Here we get the current gravity, boost acceleration, and boost amount
     # View all options in rlbot.messages.flat.MutatorSettings
     # These values are from the Physics section of the Useful Game Values wiki -> https://github.com/RLBot/RLBot/wiki/Useful-Game-Values#physics
 
@@ -151,8 +151,17 @@ def initialize_agent(self):
         base_boost_accel * 10  # Strength x 10
     )
 
+    boost_amount = (
+        "default",
+        "unlimited",
+        "slow recharge",
+        "fast recharge",
+        "no boost"
+    )
+
     self.gravity = gravity[mutators.GravityOption()]
     self.boost_accel = boost_accel[mutators.BoostStrengthOption()]
+    self.boost_amount = boost_amount[mutators.BoostOption()]
 ```
 
 ## ControllerState
