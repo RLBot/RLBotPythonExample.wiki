@@ -127,23 +127,21 @@ Mutators can only be set before the game starts by a human.
 To get the current mutators, do something like this:
 
 ```python
+from rlbot.messages.flat.BoostOption import BoostOption
+
 def initialize_agent(self):
     mutators = self.get_match_settings().MutatorSettings()
 
     # Examples
-    # Here we get the current gravity, boost acceleration, and boost amount
+    # Here we get the boost acceleration and boost amount
     # View all options in rlbot.messages.flat.MutatorSettings
+    
+    if mutators.BoostOption() == BoostOption.Unlimited_Boost:
+        # Do whatever
+
+    # Leverage some known constants to get an acceleration value based on the setting.
     # These values are from the Physics section of the Useful Game Values wiki -> https://github.com/RLBot/RLBot/wiki/Useful-Game-Values#physics
-
-    gravity = (
-        (0, 0, -650),  # Default
-        (0, 0, -325),  # Low
-        (0, 0, -1137.5),  # High
-        (0, 0, -3250)  # Super high
-    )
-
     base_boost_accel = 991 + (2/3)
-
     boost_accel = (
         base_boost_accel, # Default
         base_boost_accel * 1.5, # Strength x 1.5
@@ -151,17 +149,8 @@ def initialize_agent(self):
         base_boost_accel * 10  # Strength x 10
     )
 
-    boost_amount = (
-        "default",
-        "unlimited",
-        "slow recharge",
-        "fast recharge",
-        "no boost"
-    )
-
-    self.gravity = gravity[mutators.GravityOption()]
     self.boost_accel = boost_accel[mutators.BoostStrengthOption()]
-    self.boost_amount = boost_amount[mutators.BoostOption()]
+    
 ```
 
 ## ControllerState
