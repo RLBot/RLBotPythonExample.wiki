@@ -58,7 +58,16 @@ packet: {
             'team': 0,
             'boost': 48.0,
             'hitbox': {'length': 118, 'width': 84, 'height': 36},
-            'hitbox_offset': {'x': 13.88, 'y': 0.0, 'z': 20.75}
+            'hitbox_offset': {'x': 13.88, 'y': 0.0, 'z': 20.75},
+            'score_info': {
+                'score': 340,
+                'goals': 2,
+                'own_goals': 0,
+                'assists': 1,
+                'saves': 1,
+                'shots': 3,
+                'demolitions': 1
+            }
         },
         { ... }
     ],
