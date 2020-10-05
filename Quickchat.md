@@ -2,7 +2,7 @@
 
 ## Basics
 
-Let's take a look at how to implement quick chats.
+**Sending**
 
 ```python
 from rlbot.agents.base_agent import BaseAgent
@@ -23,7 +23,28 @@ We must import `QuickChats` from the rlbot module in order to use quick chats (l
 
 The first parameter of `send_quick_chat` is the visibility of our chat message we're going to send. This is a `bool` (`True` for team-only or `False` for everyone), but it is recommended to use `QuickChat.CHAT_TEAM_ONLY`, `QuickChat.CHAT_EVERYONE`, or `QuickChat.CHAT_NONE` instead for clarity's sake.
 
-The second parameter of `send_quick_chat` is the actual message of the chat message. A few examples are `Information_IGotIt`, `Compliments_GreatClear`, `Reactions_Calculated`, `Apologies_NoProblem`, or `PostGame_Gg`. You can find the full list [here](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L376).
+The second parameter of `send_quick_chat` is the actual message of the chat message. A few examples are `Information_IGotIt`, `Compliments_GreatClear`, `Reactions_Calculated`, `Apologies_NoProblem`, or `PostGame_Gg`. You can find the full list below (or [here](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L376)).
+
+**Receiving**
+
+To act or respond to another bot's quickchat messages, we do the following.
+
+```python
+from rlbot.agents.base_agent import BaseAgent
+from rlbot.utils.structures.quick_chats import QuickChats
+
+
+class QuickChatExampleAgent(BaseAgent):
+    def get_output(self, packet: GameTickPacket) -> SimpleControllerState:
+        return SimpleControllerState()
+
+    def handle_quick_chat(self, index, team, quick_chat):
+        self.send_quick_chat(QuickChats.CHAT_EVERYONE, QuickChats.Reactions_Okay)
+```
+
+Whenever another bot sends a quickchat message, our bot's `handle_quick_chat` function will be called. The `index` and `team` parameters are the index and team of the sender, and `quick_chat` is an enum describing the quick chat message.
+
+In the case above, whenever a message is received, our bot will respond with the "Wow!" message.
 
 ## Realistic Example
 
@@ -65,7 +86,7 @@ class QuickChatExampleAgent(BaseAgent):
 
 We've implemented the `get_game_score` function since RLBot doesn't provide a value that shows the team's overall goals, but just individual goals. We use `self.previous_frame_opponent_score` so that we can see if the other team's score has increased. We send the quick chat message if the opponent's score has increased since last frame.
 
-Additionally, by using the `handle_quick_chat` function in `BaseAgent`, we can respond to other bot's quick chats as well. So whenever another bot says nice shot, we can say thanks.
+Additionally, by using the `handle_quick_chat` function in `BaseAgent`, we respond to other bot's quick chats as well. So whenever another bot says nice shot, we can say thanks.
 
 Note: `initialize_agent` is called after the bot is ready to start. This is when we want to declare variables like `self.previous_frame_opponent_score`. It is recommended to use `initialize_agent` instead of overriding `__init__` and calling `super`, because the bot may not be fully ready (e.g. `self.get_field_info` will not work) when the bot object is being created.
 
