@@ -129,7 +129,7 @@ packet: {
 }
 ```
 
-## Mutators
+## Match settings (mutators & gamemode)
 
 Mutators can only be set before the game starts by a human.
 
@@ -139,15 +139,23 @@ To get the current mutators, do something like this:
 from rlbot.messages.flat.BoostOption import BoostOption
 
 def initialize_agent(self):
-    mutators = self.get_match_settings().MutatorSettings()
+    # See all of the match settings at https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L784
+    match_settings = self.get_match_settings()
+    mutators = matchSettings.MutatorSettings()
 
     # Examples
-    # Here we get the boost acceleration and boost amount
-    # View all options in rlbot.messages.flat.MutatorSettings
-    
+
+    # game mode - this will be one of 5 strings
+    # "Soccer", "Hoops", "Dropshot", "Hockey", "Rumble", or "Heatseeker"
+    self.gamemode = matchSettings.game_mode
+
+    # View all mutator options at https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L753
+
+    # Boost amount
     if mutators.BoostOption() == BoostOption.Unlimited_Boost:
         # Do whatever
 
+    # Boost acceleration
     # Leverage some known constants to get an acceleration value based on the setting.
     # These values are from the Physics section of the Useful Game Values wiki -> https://github.com/RLBot/RLBot/wiki/Useful-Game-Values#physics
     base_boost_accel = 991 + (2/3)
