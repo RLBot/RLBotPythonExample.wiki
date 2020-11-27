@@ -145,9 +145,16 @@ def initialize_agent(self):
 
     # Examples
 
-    # game mode - this will be one of 6 strings
-    # "Soccer", "Hoops", "Dropshot", "Hockey", "Rumble", or "Heatseeker"
-    self.gamemode = match_settings.game_mode
+    # Game mode
+    game_mode = (
+        "soccer",
+        "hoops",
+        "dropshot",
+        "hockey",
+        "rumble",
+        "heatseeker"
+    )
+    self.gamemode = game_mode[match_settings.GameMode()]
 
     # View all mutator options at https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L753
 
