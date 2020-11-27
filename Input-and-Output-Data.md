@@ -141,13 +141,13 @@ from rlbot.messages.flat.BoostOption import BoostOption
 def initialize_agent(self):
     # See all of the match settings at https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L784
     match_settings = self.get_match_settings()
-    mutators = matchSettings.MutatorSettings()
+    mutators = match_settings.MutatorSettings()
 
     # Examples
 
     # game mode - this will be one of 5 strings
     # "Soccer", "Hoops", "Dropshot", "Hockey", "Rumble", or "Heatseeker"
-    self.gamemode = matchSettings.game_mode
+    self.gamemode = match_settings.game_mode
 
     # View all mutator options at https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L753
 
