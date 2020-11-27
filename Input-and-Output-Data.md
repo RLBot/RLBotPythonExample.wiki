@@ -145,7 +145,7 @@ def initialize_agent(self):
 
     # Examples
 
-    # game mode - this will be one of 5 strings
+    # game mode - this will be one of 6 strings
     # "Soccer", "Hoops", "Dropshot", "Hockey", "Rumble", or "Heatseeker"
     self.gamemode = match_settings.game_mode
 
