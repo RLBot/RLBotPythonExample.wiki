@@ -99,7 +99,7 @@ packet: {
             'damage_index': 0,
             'absorbed_force': 0,
             'force_accum_recent': 0
-        }
+        },
         'collision_shape': {
             'type': 1,
             'box': {'length': 153.0, 'width': 153.0, 'height': 153.0},
