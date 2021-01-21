@@ -230,7 +230,9 @@ field_info: {
         {
             'team_num': int,
             'location': Vector3,
-            'direction': Vector3
+            'direction': Vector3,
+            'width': float,
+            'height': float
         },
         { ... }
     ],
