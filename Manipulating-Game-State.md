@@ -16,7 +16,7 @@ You can do that from anywhere in your bot code. The above example doesn't do any
 ```Python
 from rlbot.utils.game_state_util import GameState, BallState, CarState, Physics, Vector3, Rotator, GameInfoState
 
-car_state = CarState(jumped=False, double_jumped=False, boost_amount=87, 
+car_state = CarState(boost_amount=87, 
                      physics=Physics(velocity=Vector3(z=500), rotation=Rotator(math.pi / 2, 0, 0),
                      angular_velocity=Vector3(0, 0, 0)))
 
@@ -38,6 +38,8 @@ With the above code:
 A `None` means that the property will not be changed. For example, in the above example the ball's X and Y locations will be set to 0, but the Z will be untouched.
 
 **Warning:** Setting gravity and game speed every frame will likely cause your game to lag! It is strongly recommended you only set them when required (e.g. only at the start of the game).
+
+Also, jumped and double_jumped used to be part of the API, but they're not supported anymore and aren't coming back, sorry!
 
 ### Taking a snapshot
 
