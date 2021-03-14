@@ -23,7 +23,7 @@ We must import `QuickChats` from the rlbot module in order to use quick chats (l
 
 The first parameter of `send_quick_chat` is the visibility of our chat message we're going to send. This is a `bool` (`True` for team-only or `False` for everyone), but it is recommended to use `QuickChat.CHAT_TEAM_ONLY`, `QuickChat.CHAT_EVERYONE`, or `QuickChat.CHAT_NONE` instead for clarity's sake.
 
-The second parameter of `send_quick_chat` is the actual message of the chat message. A few examples are `Information_IGotIt`, `Compliments_GreatClear`, `Reactions_Calculated`, `Apologies_NoProblem`, or `PostGame_Gg`. You can find the full list below (or [here](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L376)).
+The second parameter of `send_quick_chat` is the actual message of the chat message. A few examples are `Information_IGotIt`, `Compliments_GreatClear`, `Reactions_Calculated`, `Apologies_NoProblem`, or `PostGame_Gg`. You can find the full list below (or [here](https://github.com/RLBot/RLBot/blob/master/src/main/flatbuffers/rlbot.fbs#L380)).
 
 **Receiving**
 
