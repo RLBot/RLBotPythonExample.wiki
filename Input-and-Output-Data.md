@@ -116,7 +116,7 @@ packet: {
         'is_kickoff_pause': False,
         'is_match_ended': False,
         'world_gravity_z': -650.0,
-        'game_speed': 1.0
+        'game_speed': 1.0,
         'frame_num': 3923
     },
     'teams': [
